@@ -684,7 +684,36 @@ footer{
         width: 100%;
     }
 
+    .btn-group{
+        max-width: 100%;
+        flex-wrap: wrap;
+    }
+
+    .btn-group .btn{
+        flex: 1 1 140px;
+        text-align: center;
+    }
+
     .contact .input-box{
         box-shadow: 7px 7px 0 #FF8700;
+    }
+
+    .contact-links{
+        width: 100%;
+        min-width: 0;
+    }
+
+    .contact-links a{
+        max-width: 100%;
+        min-width: 0;
+    }
+
+    .contact-links a i{
+        flex: 0 0 2rem;
+    }
+
+    .contact-links a span{
+        min-width: 0;
+        overflow-wrap: anywhere;
     }
 }
